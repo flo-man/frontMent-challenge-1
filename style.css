@@ -1,0 +1,37 @@
+html {
+    background-color: #d5e1ef;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background-color: white;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    width: max-content;
+    height: 600px;
+    font-family: "Outfit", sans-serif;
+}
+
+h1 {
+    color: #1F314F;
+    line-height: 120%;
+}
+
+p {
+    color: #68778D;
+    letter-spacing: 0.2px;
+    line-height: 140%;
+}
+
+img {
+    width: 400px;
+    height: 400px;
+    border-radius: 18px;
+}
